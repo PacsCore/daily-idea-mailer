@@ -302,5 +302,9 @@
   {
     "date": "2026-11-29",
     "idea": "Synchronized Markdown Notebook"
+  },
+  {
+    "date": "2026-11-30",
+    "idea": "WebSocket Message Resilience Demo"
   }
 ]
