@@ -346,5 +346,9 @@
   {
     "date": "2026-12-13",
     "idea": "CSS Scroll-Behavior Feature Detector & Fallback Sandbox"
+  },
+  {
+    "date": "2026-12-14",
+    "idea": "Natural File Sort & Collator Sandbox"
   }
 ]
