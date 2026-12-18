@@ -358,5 +358,9 @@
   {
     "date": "2026-12-17",
     "idea": "NFC Web Tag Reader and Writer"
+  },
+  {
+    "date": "2026-12-18",
+    "idea": "Natural File Sort & Collator Sandbox"
   }
 ]
