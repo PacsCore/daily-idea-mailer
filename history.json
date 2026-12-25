@@ -386,5 +386,9 @@
   {
     "date": "2026-12-24",
     "idea": "Native Picker Progressive Enhancement Tool"
+  },
+  {
+    "date": "2026-12-25",
+    "idea": "Webhook Duplicate Event Inspector"
   }
 ]
