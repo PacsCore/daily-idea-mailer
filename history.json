@@ -402,5 +402,9 @@
   {
     "date": "2026-12-30",
     "idea": "Async Timeout Race Visualizer"
+  },
+  {
+    "date": "2026-12-31",
+    "idea": "DST & Historical Time Shift Visualizer"
   }
 ]
